@@ -1,0 +1,15 @@
+{
+  "name": "loupe-et-lettres-handoff",
+  "owner": { "name": "Loupe & Lettres" },
+  "metadata": { "description": "Free Claude Code session hand-off hook by Loupe & Lettres. Created with AI assistance." },
+  "plugins": [
+    {
+      "name": "handoff-kit-lite",
+      "source": "./",
+      "description": "Re-injects tasks/handoff.md at session start, resume and compaction. Free lite version of Handoff Kit. Created with AI assistance by Loupe & Lettres.",
+      "homepage": "https://loupeetlettres.gumroad.com/l/wzvbbi",
+      "category": "productivity",
+      "keywords": ["handoff", "session", "hooks"]
+    }
+  ]
+}
